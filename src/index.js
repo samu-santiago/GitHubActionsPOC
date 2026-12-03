@@ -3,7 +3,7 @@ function createGreeting(name) {
     throw new TypeError('Informe um nome não vazio.');
   }
 
-  return `Olá, ${name.trim()}! GitHub Actions está funcionando.`;
+  return `Olá, ${name.trim()}! GitHub Actions está funcionando de verdade.`;
 }
 
 if (require.main === module) {
